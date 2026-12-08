@@ -310,3 +310,5 @@ svg { display: block; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.footer a { text-decoration: underline; text-underline-offset: 3px; }
