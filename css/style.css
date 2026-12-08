@@ -86,7 +86,7 @@ svg { display: block; }
   border-radius: 50%;
   overflow: hidden;
   background: var(--hover);
-  box-shadow: 0 0 0 1px var(--ring), 0 0 0 6px var(--bg), 0 0 0 7px rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 0 1px var(--ring), 0 0 0 6px var(--bg), 0 0 0 7px var(--line);
 }
 .avatar img {
   width: 100%;
@@ -312,3 +312,36 @@ svg { display: block; }
 }
 
 .footer a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Light theme ---------- */
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --text: #161615;
+  --muted: #66665f;
+  --line: rgba(0, 0, 0, 0.09);
+  --hover: rgba(0, 0, 0, 0.05);
+  --ring: rgba(0, 0, 0, 0.14);
+  color-scheme: light;
+}
+.theming, .theming * { transition: background-color 0.35s, color 0.35s, border-color 0.35s, box-shadow 0.35s !important; }
+#theme-btn .moon, :root[data-theme="light"] #theme-btn .sun { display: none; }
+:root[data-theme="light"] #theme-btn .moon { display: block; }
+
+/* ---------- Flip card ---------- */
+.flip { width: 196px; height: 196px; margin-top: 10px; perspective: 900px; }
+.flip-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.7s var(--ease); }
+.flip.flipped .flip-inner { transform: rotateY(180deg); }
+.face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.face .qr-tile { width: 100%; height: 100%; margin: 0; }
+.back {
+  transform: rotateY(180deg);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  padding: 10px;
+  border-radius: 18px;
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+.back a { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; color: var(--brand); transition: background-color 0.25s, transform 0.3s var(--ease); }
+.back a:hover { background: var(--hover); transform: translateY(-2px); }
+.back svg { width: 24px; height: 24px; }
