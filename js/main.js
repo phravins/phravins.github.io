@@ -8,7 +8,7 @@
 
   // The address the QR code points to. Set this to your live URL once
   // deployed (e.g. "https://phravins.github.io/"). Empty = the current page URL.
-  const SITE_URL = "";
+  const SITE_URL = "https://phravin.in/";
 
   /* ------------------------------------------------------------ */
 
