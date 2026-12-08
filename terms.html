@@ -6,10 +6,22 @@
   <title>Terms and Conditions · Phravin S</title>
   <meta name="description" content="Terms for using phravin.in." />
   <link rel="canonical" href="https://phravin.in/terms.html" />
-  <link rel="stylesheet" href="css/style.css?v=3" />
+  <script>
+    (function(){var t;try{t=localStorage.getItem("theme")}catch(e){}
+    if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";
+    document.documentElement.dataset.theme=t})();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=5" />
   <style>.page{display:block;max-width:640px}h2{font-size:1.05rem;margin:28px 0 8px}p{margin:0 0 12px}main a{text-decoration:underline}</style>
 </head>
 <body>
+  <nav class="actions" aria-label="Page actions">
+    <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch theme">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.500 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.700 5.3l-1.4 1.4M6.7 17.300l-1.4 1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z"/></svg>
+    </button>
+  </nav>
   <main class="page">
     <p><a href="/">← Back</a></p>
     <h1>Terms and Conditions</h1>
@@ -28,5 +40,6 @@
     <h2>Changes and contact</h2>
     <p>Updates will appear on this page. Questions: <a href="mailto:phravin@icloud.com">phravin@icloud.com</a>.</p>
   </main>
+  <script src="js/theme.js" defer></script>
 </body>
 </html>

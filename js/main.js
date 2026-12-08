@@ -188,6 +188,16 @@
 
   QR.render();
 
+  /* ---------- Flip: QR <-> social logos ---------- */
+  const flip = $("#flip");
+  $("#flip-btn").addEventListener("click", (e) => {
+    const flipped = flip.classList.toggle("flipped");
+    $(".front", flip).inert = flipped;
+    $(".back", flip).inert = !flipped;
+    e.currentTarget.textContent = flipped ? "Back to QR" : "Show social logos";
+    $("#scan-note").textContent = flipped ? "Tap a logo to open my profile" : "Scan to open this page on your phone";
+  });
+
   const dialog = $("#qr-dialog");
   const openQR = () => (dialog.showModal ? dialog.showModal() : dialog.setAttribute("open", ""));
   const closeQR = () => (dialog.close ? dialog.close() : dialog.removeAttribute("open"));
